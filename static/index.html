@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="My AI - مساعدك الذكي الشخصي">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/static/style.css">
+  <title>My AI</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">AI</div>
+        <div><h1>My AI</h1><p>مساعدك الشخصي</p></div>
+      </div>
+      <button id="newChat" class="new-chat" type="button">＋ محادثة جديدة</button>
+    </header>
+
+    <section id="chat" class="chat" aria-live="polite">
+      <div id="welcome" class="welcome">
+        <div class="welcome-icon">✦</div>
+        <h2>هلا بيك، شنو نشتغل اليوم؟</h2>
+        <p>اسألني، خلّيني أساعدك بالبرمجة والأفكار والتعلّم.</p>
+        <div class="suggestions">
+          <button data-prompt="علّمني أساسيات البرمجة خطوة خطوة">علّمني البرمجة</button>
+          <button data-prompt="ساعدني أبني برنامج ذكاء اصطناعي">أبني مساعد AI</button>
+          <button data-prompt="اشرح لي هذا الخطأ البرمجي بطريقة بسيطة">أصلّح خطأ برمجي</button>
+        </div>
+      </div>
+      <div id="messages" class="messages"></div>
+    </section>
+
+    <form id="composer" class="composer">
+      <textarea id="message" rows="1" maxlength="12000" placeholder="اكتب رسالتك هنا..." aria-label="رسالتك"></textarea>
+      <button id="send" type="submit" aria-label="إرسال">➤</button>
+    </form>
+    <footer>My AI يحتاج اتصال بالإنترنت · لا ترسل كلمات مرور أو مفاتيح سرية</footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

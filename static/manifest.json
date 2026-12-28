@@ -1,0 +1,12 @@
+{
+  "name": "My AI - المساعد الشخصي",
+  "short_name": "My AI",
+  "description": "مساعدك الذكي الشخصي باللغة العربية",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": []
+}
